@@ -1,10 +1,10 @@
-# Teable 1.10 No-Code Postgres Database (Community, Redis): composer spec
+# Teable No-Code Postgres Database (Community, Redis): composer spec
 
 ## Listing
 
 | Field | Value |
 |---|---|
-| Name | **Teable 1.10 No-Code Postgres Database (Community, Redis)** |
+| Name | **Teable No-Code Postgres Database (Community, Redis)** |
 | Description | Airtable-style spreadsheet UI on PostgreSQL, community edition. (63 chars) |
 | Category | Other |
 | Icon | `https://cdn.jsdelivr.net/gh/selfhst/icons@main/png/teable.png` |
